@@ -301,7 +301,7 @@
     "@vitest/ui": "1.6.0",
     "amazon-cognito-identity-js": "6.3.12",
     "aws-amplify": "5.3.18",
-    "cross-spawn": "7.0.3",
+    "cross-spawn": "7.1.1",
     "expo-linking": "6.3.1",
     "expo-web-browser": "13.0.3",
     "happy-dom": "^14.12.0",
